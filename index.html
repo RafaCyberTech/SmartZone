@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartZone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <div class="brand">
+      <img src="imag/LogoSmartZone.png" alt="Logo SmartZone" class="brand-logo">
+    </div>
+    <div class="top-bar">
+      <span id="userStatus">Nao logado</span>
+      <button id="loginBtn">Entrar</button>
+    </div>
+  </div>
+</header>
+
+<section class="search-controls">
+  <input type="text" id="search" placeholder="Pesquisar produto...">
+  <button id="ordenar">Ordenar A-Z</button>
+</section>
+
+<section class="auth-panel hidden" id="authPanel">
+  <div class="auth-panel-header">
+    <h2 id="authTitle">Entrar</h2>
+    <button id="closeAuth">Fechar</button>
+  </div>
+
+  <div class="auth-tabs">
+    <button class="auth-tab active" id="tabLogin" type="button">Login</button>
+    <button class="auth-tab" id="tabRegister" type="button">Criar conta</button>
+  </div>
+
+  <form id="loginForm" class="auth-form">
+    <input type="email" id="loginEmail" placeholder="Email" required>
+    <input type="password" id="loginPassword" placeholder="Senha" required>
+    <button type="submit">Entrar</button>
+  </form>
+
+  <form id="registerForm" class="auth-form hidden">
+    <input type="text" id="registerName" placeholder="Nome completo" required>
+    <input type="email" id="registerEmail" placeholder="Email" required>
+    <input type="password" id="registerPassword" placeholder="Senha" required>
+    <button type="submit">Criar conta</button>
+  </form>
+
+  <p id="authMessage" class="auth-message"></p>
+</section>
+
+<button class="cart" id="cartToggle">
+  Carrinho: <span id="cartCount">0</span>
+</button>
+
+<section class="cart-panel hidden" id="cartPanel">
+  <div class="cart-panel-header">
+    <h2>Meu carrinho</h2>
+    <div class="cart-panel-actions">
+      <button id="limparCarrinho" class="btn-secundario" type="button">Limpar tudo</button>
+      <button id="fecharCarrinho" type="button">Fechar</button>
+    </div>
+  </div>
+  <ul id="cartItems"></ul>
+  <p id="cartEmpty">O carrinho esta vazio.</p>
+  <div class="cart-footer">
+    <p id="cartTotal">Total: 0 MT</p>
+    <a href="checkout.html" id="checkoutBtn" class="btn-link">Ir para checkout</a>
+  </div>
+</section>
+
+<section class="filter-controls">
+  <input type="number" id="precoMax" placeholder="Preco maximo">
+</section>
+
+<p id="status"></p>
+
+<ul id="lista"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
